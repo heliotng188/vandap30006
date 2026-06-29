@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lịch vấn đáp 30/06 — Đồ án Tổ chức triển khai dự án</title>
+<meta name="description" content="Tra cứu giờ vấn đáp Đồ án Tổ chức triển khai dự án, chiều 30/06/2026. Nhập MSSV hoặc họ tên để xem giờ có mặt của bạn.">
+<meta name="theme-color" content="#0E4D7B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese,latin" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="bar" id="bar"><div class="wrap">
+  <span class="b"><span class="dot"></span>Vấn đáp TCTKDA</span>
+  <span class="spacer"></span>
+  <button class="findbtn" id="findbtn">Tìm giờ của tôi</button>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <p class="eyebrow"><span class="pip"></span>Lịch chính thức · Chiều 30/06/2026</p>
+  <h1>Tra cứu giờ vấn đáp của bạn</h1>
+  <p class="sub">Đồ án Tổ chức triển khai dự án — lớp 67KT2 và 67KT7. Nhập MSSV để biết giờ có mặt và khung giờ vào phòng.</p>
+  <div class="stats" id="stats"></div>
+</div></header>
+
+<main class="wrap">
+  <div class="searchwrap">
+    <div class="search">
+      <h2>Tìm giờ của tôi</h2>
+      <p class="k">Nhập MSSV hoặc họ tên (gõ không dấu cũng được).</p>
+      <div class="field">
+        <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="vd 0266367 hoặc Quốc Anh">
+        <button class="clr" id="clear" type="button">Xóa</button>
+      </div>
+      <div class="result" id="result" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="sec" id="schedSec"><h2>Lịch theo khung giờ</h2><span class="c" id="wcount"></span></div>
+  <div class="filters" id="filters"></div>
+  <div id="windows"></div>
+
+  <section id="gvOverview" hidden></section>
+
+  <section class="notes">
+      <h2>Chú ý</h2>
+      <ul>
+        <li><span class="mk">1</span><span>Có mặt đúng <b>giờ có mặt</b> trong kết quả tra cứu, rồi chờ được gọi.</span></li>
+        <li><span class="mk">2</span><span>Thời lượng thực tế <b>có thể ngắn hoặc dài hơn</b>, nên giờ vào phòng chỉ là dự kiến và có thể xê dịch. Theo dõi thứ tự gọi tại phòng.</span></li>
+        <li><span class="mk">3</span><span>Đừng đến quá sớm trước giờ có mặt để tránh ùn ứ ngoài phòng.</span></li>
+        <li><span class="mk">4</span><span>Vào vấn đáp <b>mang theo thuyết minh và bản vẽ</b> để bảo vệ. Sau đó bốc <b>ba câu hỏi từ hai giỏ A và B</b> và trả lời trực tiếp.</span></li>
+        <li><span class="mk">5</span><span>Có một khoảng nghỉ <b>15:00–15:15</b>. Nếu lỡ giờ, gặp giảng viên điều phối để được xếp lại.</span></li>
+      </ul>
+    </section>
+</main>
+
+<footer><div class="wrap">
+  <div class="src">Lịch chính thức · Khoa Kinh tế &amp; Quản lý xây dựng — HUCE</div>
+  <div id="updated" style="margin-top:5px"></div>
+</div></footer>
+
+<script src="data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
